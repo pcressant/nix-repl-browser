@@ -288,4 +288,4 @@ po/compile.sh
 
 ## License
 
-MIT, see [LICENSE](LICENSE).
+MIT, see [LICENSE](LICENSE). © 2026 Patrick CRESSANT.

@@ -1,12 +1,13 @@
 # French translation of nix-repl-browser.
 # This file is distributed under the same license as the nix-repl-browser package.
+# Patrick CRESSANT, 2026.
 msgid ""
 msgstr ""
 "Project-Id-Version: nix-repl-browser\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-12 02:25+0100\n"
 "PO-Revision-Date: 2026-12-12 00:00+0100\n"
-"Last-Translator: pcressant\n"
+"Last-Translator: Patrick CRESSANT\n"
 "Language-Team: French\n"
 "Language: fr\n"
 "MIME-Version: 1.0\n"
